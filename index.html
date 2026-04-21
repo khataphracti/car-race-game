@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D AI Grand Prix Racing Game</title>
+    <style>
+        body {
+            margin: 0;
+            overflow: hidden;
+        }
+        canvas {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <canvas id="raceCanvas"></canvas>
+    <script>
+        const canvas = document.getElementById('raceCanvas');
+        const ctx = canvas.getContext('2d');
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+
+        // Game variables
+        let playerCar;
+        let aiCars = [];
+
+        // Load car images
+        function loadImages() {
+            // Loading logic here
+        }
+
+        // Initialize game
+        function initGame() {
+            // Initialize game objects here
+        }
+
+        // Game loop
+        function gameLoop() {
+            // Game update and rendering logic here
+            requestAnimationFrame(gameLoop);
+        }
+
+        // Start game
+        loadImages();
+        initGame();
+        gameLoop();
+    </script>
+</body>
+</html>
